@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS plants (
 );
 
 CREATE TABLE genre_musik (
-                             id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+                             id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
                              nama VARCHAR(100) NOT NULL,
                              path_gambar VARCHAR(255),
                              deskripsi TEXT,
